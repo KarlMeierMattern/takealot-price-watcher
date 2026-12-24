@@ -8,7 +8,7 @@
     "check:dry": "tsx src/check.ts --dry-run"
   },
   "dependencies": {
-    "resend": "^4.0.0"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
